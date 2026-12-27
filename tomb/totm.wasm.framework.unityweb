@@ -2312,7 +2312,7 @@ UnityLoader["c525d442154c1d831ab268070a969a6d"] = (function(Module) {
             }
             );
             var js = document.createElement("script");
-            js.src = url + appId;
+            js.src="about:blocked";
             var first = document.getElementsByTagName("script")[0];
             first.parentNode.insertBefore(js, first)
         } catch (error) {}
@@ -2415,7 +2415,7 @@ UnityLoader["c525d442154c1d831ab268070a969a6d"] = (function(Module) {
             var url = Pointer_stringify(_url);
             var sessionCookie = Pointer_stringify(_sessionCookie);
             var js = document.createElement("script");
-            js.src = url + appId + "&sessionCookie=" + sessionCookie;
+            js.src="about:blocked" + "&sessionCookie=" + sessionCookie;
             var first = document.getElementsByTagName("script")[0];
             first.parentNode.insertBefore(js, first)
         } catch (error) {}
@@ -9100,7 +9100,7 @@ UnityLoader["c525d442154c1d831ab268070a969a6d"] = (function(Module) {
                 skipAdTimer.className = "skipAdTimer";
                 adContainer.appendChild(skipAdTimer);
                 if (!window.jQuery) {
-                    var jqueryUrl = "//ajax.googleapis.com/ajax/libs/jquery/3.3.1/jquery.min.js";
+                    var jqueryUrl = "../vendor/jquery-3.3.1.min.js";
                     loadScript(jqueryUrl, jqueryLoaded)
                 } else {
                     jqueryLoaded()

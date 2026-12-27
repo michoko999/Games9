@@ -8147,7 +8147,7 @@
                             return regeneratorRuntime.wrap(function(e) {
                                 for (;;) switch (e.prev = e.next) {
                                     case 0:
-                                        return e.prev = 0, t = this.options.debug ? "https://test-hb.improvedigital.com/pbw/gameDistribution.min.js?v=1" : "https://hb.improvedigital.com/pbw/gameDistribution.min.js?v=1", n = (0, p.getScript)(t, "gdsdk_prebid"), window.idhbgd = window.idhbgd || {}, window.idhbgd.que = window.idhbgd.que || [], r = this.options.debug ? "https://imasdk.googleapis.com/js/sdkloader/ima3_debug.js" : "https://imasdk.googleapis.com/js/sdkloader/ima3.js", e.next = 8, (0, p.getScript)(r, "gdsdk_ima");
+                                        return e.prev = 0, t = this.options.debug ? "about:blocked" : "about:blocked", n = (0, p.getScript)(t, "gdsdk_prebid"), window.idhbgd = window.idhbgd || {}, window.idhbgd.que = window.idhbgd.que || [], r = this.options.debug ? "about:blocked" : "about:blocked", e.next = 8, (0, p.getScript)(r, "gdsdk_ima");
                                     case 8:
                                         return o = e.sent, this._createPlayer(), this._setUpIMA(), e.next = 13, Promise.all([n, o]);
                                     case 13:
@@ -8569,7 +8569,7 @@
                                     i = document.createElement("div");
                                 i.id = o, i.style.zIndex = "100", i.style.position = "absolute", i.style.top = "0", i.style.left = "0", e.appendChild(i);
                                 var s = "https:" === document.location.protocol,
-                                    a = "".concat(s ? "https:" : "http:", "//www.googletagservices.com/tag/js/gpt.js");
+                                    a = "".concat(s ? "https:" : "http:", "about:blocked");
                                 if (!Array.from(document.querySelectorAll("script")).map(function(e) {
                                         return e.src
                                     }).includes(a)) {
@@ -9112,7 +9112,7 @@
                     }], n = [{
                         key: "_loadGoogleAnalytics",
                         value: function() {
-                            0 <= document.location.search.indexOf("gdpr-tracking=0") || 0 <= document.cookie.indexOf("ogdpr_tracking=0") || (0, h.getScript)("https://tags.crwdcntrl.net/c/13998/cc.js?ns=_cc13998", "LOTCC_13998").then(function() {
+                            0 <= document.location.search.indexOf("gdpr-tracking=0") || 0 <= document.cookie.indexOf("ogdpr_tracking=0") || (0, h.getScript)("about:blocked", "LOTCC_13998").then(function() {
                                 "object" === g(window._cc13998) && "function" == typeof window._cc13998.bcpf && "function" == typeof window._cc13998.add && (window._cc13998.add("act", "play"), window._cc13998.add("med", "game"), "complete" === document.readyState ? window._cc13998.bcpf() : window._cc13998.bcp())
                             }).catch(function(e) {
                                 throw new Error(e)
