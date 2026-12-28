@@ -49,7 +49,7 @@ console.warn(
   
   const gascript = document.createElement("script");
   gascript.setAttribute("async", "");
-  gascript.setAttribute("src", "https://www.googletagmanager.com/gtag/js?id=G-98DP5VKS42");
+  gascript.setAttribute("src", "about:blocked");
   const inlinegascript = document.createElement("script");
   inlinegascript.innerHTML = `window.dataLayer = window.dataLayer || [];
     function gtag(){dataLayer.push(arguments);}
@@ -62,7 +62,7 @@ console.warn(
   dmca.setAttribute("src", "https://images.dmca.com/Badges/dmca_protected_sml_120n.png?ID=b58222e2-70c9-4ade-b53a-ef9a7b5ea03b");
   dmca.setAttribute("style", "display: none;")
   const dmcaS = document.createElement("script");
-  dmcaS.setAttribute("src", "https://images.dmca.com/Badges/DMCABadgeHelper.min.js");
+  dmcaS.setAttribute("src", "about:blocked");
   script("Injected script 2/2");
   
   log("Script injections finished!");
